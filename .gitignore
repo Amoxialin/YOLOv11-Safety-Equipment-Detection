@@ -1,0 +1,60 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Virtual env =====
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# ===== IDE / OS =====
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===== YOLO / training artifacts =====
+runs/
+save_models/
+defense_materials/
+.yolo_cfg/
+*.pt
+*.onnx
+*.engine
+*.torchscript
+*.tflite
+
+# ===== Dataset (ignore all raw/rebuilt data) =====
+datasets/helmet-vest/rebuild
+datasets/helmet-vest/test
+datasets/helmet-vest/train
+datasets/helmet-vest/valid
+
+# ===== Logs / evidence / local DB =====
+violations/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.log
+
+# ===== Temp / large local files =====
+tmp_*.jpg
+tmp_*.png
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.7z

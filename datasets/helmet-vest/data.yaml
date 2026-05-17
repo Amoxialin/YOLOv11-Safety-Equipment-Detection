@@ -1,0 +1,16 @@
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  0: helmet
+  1: vest
+
+roboflow:
+  workspace: arman-keresh-lbrre
+  project: helmet-vest-0lcu5
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/arman-keresh-lbrre/helmet-vest-0lcu5/dataset/2
