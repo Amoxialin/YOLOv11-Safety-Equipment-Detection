@@ -1,3 +1,7 @@
+#conda create -n yolo_env python==3.8
+#conda activate yolo_env
+#pip install -r requirements.txt
+
 ultralytics==8.3.152
 torch==2.3.1
 torchvision==0.18.1
